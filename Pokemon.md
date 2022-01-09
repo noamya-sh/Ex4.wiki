@@ -1,0 +1,1 @@
+This class for the purpose of the Pokemon received from the server. This class stores the value of the Pokemon, its location and direction.
