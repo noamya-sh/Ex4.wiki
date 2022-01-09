@@ -1,0 +1,1 @@
+This class for knowledge of the edges of the graph. A edge can contain more than one Pokemon so that way we can know exactly which rib to send the agents to.
