@@ -1,0 +1,1 @@
+This class for the purpose of the agent received from the server. This class stores the agent's value, speed, and location, as well as the src and dest at this time.
